@@ -1,4 +1,4 @@
-package com.example.rainwater_calculator
+package com.example.skillstreak
 
 import io.flutter.embedding.android.FlutterActivity
 
