@@ -1,0 +1,18 @@
+.DS_Store
+
+# Flutter and Android build outputs
+Source-Code/.dart_tool/
+Source-Code/build/
+Source-Code/.flutter-plugins-dependencies
+Source-Code/android/local.properties
+Source-Code/android/.gradle/
+/apk/*.apk
+/apk/*.aab
+
+# Local signing credentials
+*.jks
+*.keystore
+key.properties
+
+# Runtime and captured input logs
+*.log
